@@ -1,0 +1,23 @@
+version = 1
+revision = 5
+requires-python = ">=3.11"
+
+[[package]]
+name = "python-cowsay"
+version = "1.2.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/df/f8/2e25454128939d984b94789b1ad60bba2851db21981e8d3652a202bf2ab9/python_cowsay-1.2.2.tar.gz", hash = "sha256:e2700075e3814dd3d3da40d678f04abfc7916dc8c4ea289449b5d91481061988", size = 31155, upload-time = "2025-09-02T22:14:10.467Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/c1/79/0a8fbb511331b70c739c21280f4c6d85b39a3f64bd0af9ef86cde249c2eb/python_cowsay-1.2.2-py3-none-any.whl", hash = "sha256:f0da51568721cf4a921171e825896489b0b304d7843e1ef51c89c8c52994f1d2", size = 37914, upload-time = "2025-09-02T22:14:09.03Z" },
+]
+
+[[package]]
+name = "tam-cowsay"
+version = "0.1.0"
+source = { editable = "." }
+dependencies = [
+    { name = "python-cowsay" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "python-cowsay", specifier = ">=1.2.2" }]
